@@ -7,7 +7,7 @@
 | **Institution** | Cambodia Academy of Digital Technology (CADT) |
 | **Major** | Computer Science (Software Engineering) |
 | **Year** | Year 1 (Foundation Year) |
-| **Current Focus** | GitHub Portfolios, Zotero Research & Safe AI Workflows |
+| **Current Focus** | GitHub Portfolios, Prompt Engeering & CRAAP Test & KWHL Plan |
 
 ---
 
