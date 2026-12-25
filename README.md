@@ -20,7 +20,7 @@ I am a Year 1 Computer Science (Software Engineering) student at CADT in Phnom P
 | :--- | :--- |
 | **GitHub** | Creating a public profile repository, structuring a `README.md`, and writing clear commit messages explaining what changed and why |
 | **KWHL Plan** | K for Know, W for Want, H for How, L for Learning |
-| **CRAAP** | , How to use five questions for every source |
+| **CRAAP** | How to use five questions for every source |
 | **Prompt Engeering** | How to write the use better prompt using 5-Part Formula |
 | **Repository Safety** | Keeping public repositories professional and free of private data, passwords, or API keys |
 
