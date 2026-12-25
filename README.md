@@ -1,36 +1,30 @@
-# Rotha Sochhat — Digital Literacy & AI Portfolio
+# >_ Rotha Sochhat — Digital Literacy & AI Portfolio
 
-> Year 1 **Computer Science (Software Engineering)** student at CADT, Phnom Penh | Progress: **Up to Week 7**
-
-| Field | Details |
-| :--- | :--- |
-| **Institution** | Cambodia Academy of Digital Technology (CADT) |
-| **Major** | Computer Science (Software Engineering) |
-| **Year** | Year 1 (Foundation Year) |
-| **Current Focus** | GitHub Portfolios, Zotero Research & Safe AI Workflows |
+```yaml
+student: "Rotha Sochhat"
+university: "CADT, Phnom Penh"
+major: "Computer Science (Software Engineering)"
+year: 1
+progress: "Weeks 1–7"
+tools: ["GitHub", "Zotero", "Markdown"]
+```
 
 ---
 
 ## About me
-I am a Year 1 Computer Science (Software Engineering) student at CADT in Phnom Penh. Through Week 7, I am building structured digital habits in version control, source management, and verifying AI-generated drafts before publishing.
+Year 1 **Computer Science (Software Engineering)** student at the Cambodia Academy of Digital Technology (CADT) in Phnom Penh. Through Week 7, I am building a clean, verifiable GitHub portfolio alongside organised research and safe AI habits.
 
 ## What I learned (Up to Week 7)
-
-| Area | Key Skills Practiced |
-| :--- | :--- |
-| **GitHub & Version Control** | Creating a public profile repository, structuring a `README.md`, and writing clear commit messages explaining what changed and why |
-| **Markdown** | Formatting headings, bold text, bullet lists, tables, blockquotes, and clickable links |
-| **Zotero Reference Management** | Organising sources into project collections, writing notes in my own words, syncing backups, and generating citations |
-| **AI Verification** | Fact-checking AI drafts against real work and removing false or exaggerated claims |
-| **Repository Safety** | Keeping public repositories professional and free of private data, passwords, or API keys |
+- `git & github` — Setting up a public profile repository, structuring a 5-part `README.md`, and writing clear commit messages that explain what changed and why.
+- `markdown` — Formatting readable documentation with headings, YAML code blocks, inline code, bullet lists, and clickable links.
+- `zotero` — Organising course references into project collections, taking notes in my own words, syncing backups, and generating citations.
+- `ai-verification` — Checking AI drafts line by line against my actual work and removing unverified or exaggerated claims.
+- `repo-safety` — Keeping public repositories professional and free of personal emails, phone numbers, IDs, passwords, or API keys.
 
 ## Tools I used
-
-| Tool | How I Use It |
-| :--- | :--- |
-| **GitHub** | Hosting my public portfolio repository and tracking my commit history |
-| **Zotero** | Collecting, tagging, backing up, and citing course and project references |
-| **Markdown** | Designing clean, readable documentation for my repository |
+- **`GitHub`** — Hosting my public portfolio repository and tracking my commit history
+- **`Zotero`** — Collecting, tagging, backing up, and citing project sources
+- **`Markdown`** — Writing clean plain-text documentation for my repository
 
 ## Contact
 - **GitHub:** [github.com/rothasochhat](https://github.com/rothasochhat)
