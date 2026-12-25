@@ -19,8 +19,8 @@ I am a Year 1 Computer Science (Software Engineering) student at CADT in Phnom P
 | Area | Key Skills Practiced |
 | :--- | :--- |
 | **GitHub & Version Control** | Creating a public profile repository, structuring a `README.md`, and writing clear commit messages explaining what changed and why |
-| **Markdown** | Formatting headings, bold text, bullet lists, tables, blockquotes, and clickable links |
-| **Zotero Reference Management** | Organising sources into project collections, writing notes in my own words, syncing backups, and generating citations |
+| **KWHL Plan** | K for Know, W for Want, H for How, L for Learning |
+| **Zotero Reference Management** | , writing notes in my own words, syncing backups, and generating citations |
 | **AI Verification** | Fact-checking AI drafts against real work and removing false or exaggerated claims |
 | **Repository Safety** | Keeping public repositories professional and free of private data, passwords, or API keys |
 
